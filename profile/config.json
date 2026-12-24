@@ -63,6 +63,13 @@
       "handle": "@useraka61",
       "url": "https://github.com/useraka61",
       "slug": "siGithub"
+    },
+    {
+      "id": "phone",
+      "label": "Telefon",
+      "handle": "0532 219 7161",
+      "url": "tel:+905322197161",
+      "slug": "phone"
     }
   ]
 }
