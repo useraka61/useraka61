@@ -1,172 +1,67 @@
 {
-  "username": "hsynpsdmr",
-  "headerName": "HUSEYIN",
-  "fullName": "Hüseyin Paşa DEMİR",
-  "role": "Software Developer · Flutter & Mobile · Ankara",
-  "location": "Ankara, Turkey",
-  "website": "godmode.dev",
+  "username": "useraka61",
+  "headerName": "ABDURRAH",
+  "fullName": "Abdurrahim Kaygusuz",
+  "role": "Yazılım & IT Destek · SQL Server, POS & ERP · C# / .NET ve React",
+  "location": "Ankara, Türkiye",
+  "website": "github.com/useraka61",
   "about": [
-    {
-      "date": "2026",
-      "message": "Software Developer at Barsoft Yazılım (Ankara, 6+ years)"
-    },
-    {
-      "date": "2025",
-      "message": "Building AI-powered mobile apps: Artaist & Facebuilding"
-    },
-    {
-      "date": "2024",
-      "message": "Flutter, Android, .NET, TypeScript & Next.js across mobile and web"
-    },
-    {
-      "date": "2020",
-      "message": "B.Sc. Computer Engineering, İnönü University (2015–2020)"
-    }
+    { "date": "NOW", "message": "Perakende ve restoran yazılımlarında IT destek" },
+    { "date": "FOCUS", "message": "SQL Server, POS entegrasyonları, şube ve kasa bağlantıları" },
+    { "date": "DEV", "message": "C# / .NET ve React ile iş uygulamaları geliştiriyorum" },
+    { "date": "BASE", "message": "Ankara, Türkiye" }
   ],
   "stack": [
-    {
-      "name": "Flutter",
-      "slug": "siFlutter"
-    },
-    {
-      "name": "Dart",
-      "slug": "siDart"
-    },
-    {
-      "name": "TypeScript",
-      "slug": "siTypescript"
-    },
-    {
-      "name": "Next.js",
-      "slug": "siNextdotjs"
-    },
-    {
-      "name": "React",
-      "slug": "siReact"
-    },
-    {
-      "name": "Node.js",
-      "slug": "siNodedotjs"
-    },
-    {
-      "name": ".NET",
-      "slug": "siDotnet"
-    },
-    {
-      "name": "Java",
-      "slug": "customJava"
-    },
-    {
-      "name": "Android",
-      "slug": "siAndroid"
-    },
-    {
-      "name": "Firebase",
-      "slug": "siFirebase"
-    },
-    {
-      "name": "PostgreSQL",
-      "slug": "siPostgresql"
-    },
-    {
-      "name": "MySQL",
-      "slug": "siMysql"
-    },
-    {
-      "name": "Unity",
-      "slug": "siUnity"
-    },
-    {
-      "name": "Tailwind",
-      "slug": "siTailwindcss"
-    },
-    {
-      "name": "Docker",
-      "slug": "siDocker"
-    },
-    {
-      "name": "Git",
-      "slug": "siGit"
-    }
+    { "name": "C#", "slug": "siCsharp" },
+    { "name": ".NET", "slug": "siDotnet" },
+    { "name": "SQL Server", "slug": "siMicrosoftsqlserver" },
+    { "name": "React", "slug": "siReact" },
+    { "name": "TypeScript", "slug": "siTypescript" },
+    { "name": "POS", "slug": "pos" },
+    { "name": "ERP", "slug": "erp" },
+    { "name": "Git", "slug": "siGit" }
   ],
   "projects": [
     {
-      "id": "artaist",
-      "name": "Artaist",
-      "url": "https://artaistapp.com/",
-      "description": "AI-powered mobile app for creative art and visual generation.",
-      "language": "Flutter",
-      "tags": [
-        "AI",
-        "Mobile",
-        "Flutter"
-      ]
+      "id": "barsoft-sql-assistant",
+      "name": "Barsoft SQL Assistant",
+      "url": "https://github.com/useraka61/abdus6106",
+      "description": "SQL Server güncelleme betiklerini karşılaştırıp tablo, kolon ve prosedür değişikliklerini raporlayan araç.",
+      "language": "C#",
+      "tags": ["SQL Server", "Database", "Tool"]
     },
     {
-      "id": "facebuilding",
-      "name": "Facebuilding",
-      "url": "https://facebuilding.co",
-      "description": "AI-powered mobile app for guided facial fitness and routines.",
-      "language": "Flutter",
-      "tags": [
-        "AI",
-        "Mobile",
-        "Health"
-      ]
+      "id": "remmymoda",
+      "name": "RemmyModa",
+      "url": "https://github.com/useraka61/abdus6106",
+      "description": "React, ASP.NET Core ve SQL Server ile geliştirdiğim e-ticaret projesi.",
+      "language": "C# / React",
+      "tags": ["E-commerce", "React", "SQL Server"]
     },
     {
-      "id": "godmode",
-      "name": "godmode.dev",
-      "url": "https://godmode.dev",
-      "description": "Terminal-inspired developer portfolio showcasing apps and projects.",
-      "language": "TypeScript",
-      "tags": [
-        "Portfolio",
-        "Web",
-        "UI"
-      ]
+      "id": "kuntay-ticaret",
+      "name": "Kuntay Ticaret",
+      "url": "https://kuntayticaret.com/",
+      "description": "Kuntay Ticaret için geliştirdiğim ve yayına aldığım web sitesi.",
+      "language": "Web",
+      "tags": ["Website", "Business"]
     },
     {
-      "id": "orionplus",
-      "name": "OrionPlus",
-      "url": "https://app.orionplus.com.tr/",
-      "description": "Cloud ERP platform for retail & business operations (web & mobile).",
-      "language": "TypeScript",
-      "tags": [
-        "ERP",
-        "Next.js",
-        "Mobile"
-      ]
+      "id": "portfolio",
+      "name": "Proje Portföyü",
+      "url": "https://github.com/useraka61/abdus6106",
+      "description": "Projelerim ve çalışma alanlarımla ilgili kısa tanıtım.",
+      "language": "GitHub",
+      "tags": ["Portfolio", "Projects"]
     }
   ],
   "links": [
     {
-      "id": "instagram",
-      "label": "Instagram",
-      "handle": "@hsynpsdmr",
-      "url": "https://instagram.com/hsynpsdmr",
-      "slug": "siInstagram"
-    },
-    {
       "id": "github",
       "label": "GitHub",
-      "handle": "@hsynpsdmr",
-      "url": "https://github.com/hsynpsdmr",
+      "handle": "@useraka61",
+      "url": "https://github.com/useraka61",
       "slug": "siGithub"
-    },
-    {
-      "id": "linkedin",
-      "label": "LinkedIn",
-      "handle": "in/hsynpsdmr",
-      "url": "https://linkedin.com/in/hsynpsdmr",
-      "slug": "customLinkedin"
-    },
-    {
-      "id": "email",
-      "label": "Email",
-      "handle": "hsynpsdmr@gmail.com",
-      "url": "mailto:hsynpsdmr@gmail.com",
-      "slug": "customEmail"
     }
   ]
 }
