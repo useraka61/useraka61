@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg">
-  <img alt="Abdurrahim Kaygusuz (useraka61) — Yazılım &amp; IT Destek · SQL Server, POS &amp; ERP · C# / .NET ve React" src="profile/cards/header-dark.svg" width="100%">
+  <img alt="Abdurrahim Kaygusuz (useraka61) — Yazılım &amp; IT Destek · SQL Server / POS / ERP" src="profile/cards/header-dark.svg" width="100%">
 </picture>
 
 <picture>
