@@ -346,7 +346,7 @@ function fmtDateShort(iso) {
 
 // Read avatar.jpg and produce a 40x40 grid of portrait levels (0 = bg, 1..6 = features)
 async function buildPortraitGrid() {
-  const { data, info } = await sharp(avatarPath)
+  const { data, info } = await sharp(config.avatarUrl ? Buffer.from(await (await fetch(config.avatarUrl)).arrayBuffer()) : fs.readFileSync(avatarPath))
     .resize(40, 40, { fit: "cover" })
     .raw()
     .toBuffer({ resolveWithObject: true });
