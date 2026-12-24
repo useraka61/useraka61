@@ -70,7 +70,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/useraka61"><picture>  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-github-light.svg">  <img alt="GitHub: @useraka61" src="profile/cards/link-github-dark.svg" width="23%"></picture></a>
+  <a href="https://github.com/useraka61"><picture>  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-github-light.svg">  <img alt="GitHub: @useraka61" src="profile/cards/link-github-dark.svg" width="23%"></picture></a> <a href="tel:+905322197161"><picture>  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-phone-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-phone-light.svg">  <img alt="Telefon: 0532 219 7161" src="profile/cards/link-phone-dark.svg" width="23%"></picture></a>
 </p>
 
 <picture>
